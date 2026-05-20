@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Service
+ServiceTypes=Krita/PythonPlugin
+X-KDE-Library=bch_scaler
+X-Python-2-Compatible=false
+Name=Bch Scaler
+Comment=Layer Scaling and positioning utility
